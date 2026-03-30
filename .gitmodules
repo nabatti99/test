@@ -1,3 +1,6 @@
 [submodule "nft-marketplace"]
 	path = nft-marketplace
 	url = https://github.com/nabatti99/nft-marketplace
+[submodule "backend-smart-bin"]
+	path = backend-smart-bin
+	url = https://github.com/nabatti99/backendSmartBin
